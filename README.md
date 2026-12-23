@@ -2,19 +2,58 @@
 
 A one-time code input that finds the code in a pasted message. A calendar heatmap you can drag over. And form controls made of water, paper, wool and wax. Each one is a TypeScript file in your project, plus one or two small files they share. No packages besides React, and they install with the shadcn command.
 
-**[Try every one of them live](https://uistax.com/demos/parts/)**
+**[Try every one of them live](https://uistax.com/demos/parts/)** · [on 21st.dev](https://21st.dev/@uistax)
 
-### YearMap
+### Pour
 
-![YearMap](pictures/year-map.jpg)
+![Pour, being used on a phone](pictures/pour.gif)
 
-Drag over any days and read their sum, average and best day while you drag, next to the same stretch before or a year ago.
+You tip a glass into its neighbour. What leaves one arrives in the other, so the sum is always right.
 
-- **The job:** See a year of activity, sales or attendance, one square per day.
-- **Keys:** Arrows move through days and weeks, Enter selects a day, Shift with arrows makes the stretch longer, Page Up and Page Down change the year, Escape clears.
+- **The job:** Split a fixed total: a budget, shares, time, a mix.
+- **Keys:** Up fills this glass from the one you were on before, down pours back. Page keys pour more. Tab goes to the next glass.
 
 ```
-npx shadcn@latest add https://uistax.com/demos/parts/r/year-map.json
+npx shadcn@latest add https://uistax.com/demos/parts/r/pour.json
+```
+
+### Seal
+
+![Seal, being used on a phone](pictures/seal.gif)
+
+You press a stamp into warm wax. How long and how firm you press is how deep it goes, and a light tap is not enough.
+
+- **The job:** Approve or lock something that matters.
+- **Keys:** Hold Space or Enter to press. On a sealed one it breaks the wax.
+
+```
+npx shadcn@latest add https://uistax.com/demos/parts/r/seal.json
+```
+
+### Tear
+
+![Tear, being used on a phone](pictures/tear.gif)
+
+The row tears off like paper from its edge. The roll waits in the gap, and you can heal the tear at any point.
+
+- **The job:** Delete a row, with time to think again.
+- **Keys:** Delete tears it off, Enter on the button too. Then Put back has the focus, and the row waits until you leave it.
+
+```
+npx shadcn@latest add https://uistax.com/demos/parts/r/tear.json
+```
+
+### Knit
+
+![Knit, being used on a phone](pictures/knit.gif)
+
+Every change is a few rows of wool. Pull the thread and the last changes come undone, push it back and they knit up again.
+
+- **The job:** Go back through the history of a file.
+- **Keys:** Left and right arrow go one change back and forth. Home is the start, End is the newest.
+
+```
+npx shadcn@latest add https://uistax.com/demos/parts/r/knit.json
 ```
 
 ### CodeInput
@@ -30,56 +69,17 @@ Paste the whole message and it finds the code. After a mistake you change only t
 npx shadcn@latest add https://uistax.com/demos/parts/r/code-input.json
 ```
 
-### Pour
+### YearMap
 
-![Pour](pictures/pour.jpg)
+![YearMap](pictures/year-map.jpg)
 
-You tip a glass into its neighbour. What leaves one arrives in the other, so the sum is always right.
+Drag over any days and read their sum, average and best day while you drag, next to the same stretch before or a year ago.
 
-- **The job:** Split a fixed total: a budget, shares, time, a mix.
-- **Keys:** Up fills this glass from the one you were on before, down pours back. Page keys pour more. Tab goes to the next glass.
-
-```
-npx shadcn@latest add https://uistax.com/demos/parts/r/pour.json
-```
-
-### Tear
-
-![Tear](pictures/tear.jpg)
-
-The row tears off like paper from its edge. The roll waits in the gap, and you can heal the tear at any point.
-
-- **The job:** Delete a row, with time to think again.
-- **Keys:** Delete tears it off, Enter on the button too. Then Put back has the focus, and the row waits until you leave it.
+- **The job:** See a year of activity, sales or attendance, one square per day.
+- **Keys:** Arrows move through days and weeks, Enter selects a day, Shift with arrows makes the stretch longer, Page Up and Page Down change the year, Escape clears.
 
 ```
-npx shadcn@latest add https://uistax.com/demos/parts/r/tear.json
-```
-
-### Knit
-
-![Knit](pictures/knit.jpg)
-
-Every change is a few rows of wool. Pull the thread and the last changes come undone, push it back and they knit up again.
-
-- **The job:** Go back through the history of a file.
-- **Keys:** Left and right arrow go one change back and forth. Home is the start, End is the newest.
-
-```
-npx shadcn@latest add https://uistax.com/demos/parts/r/knit.json
-```
-
-### Seal
-
-![Seal](pictures/seal.jpg)
-
-You press a stamp into warm wax. How long and how firm you press is how deep it goes, and a light tap is not enough.
-
-- **The job:** Approve or lock something that matters.
-- **Keys:** Hold Space or Enter to press. On a sealed one it breaks the wax.
-
-```
-npx shadcn@latest add https://uistax.com/demos/parts/r/seal.json
+npx shadcn@latest add https://uistax.com/demos/parts/r/year-map.json
 ```
 
 ## By hand

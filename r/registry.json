@@ -50,6 +50,29 @@
       "docs": "Import { CodeInput } from \"@/components/ui/code-input\". Colours: --part-accent, --part-surface, --part-text."
     },
     {
+      "name": "toasts",
+      "type": "registry:ui",
+      "title": "Toasts",
+      "description": "Toasts from anywhere, joined when equal, with an undo that does not run away.",
+      "author": "uistax",
+      "dependencies": [],
+      "files": [
+        {
+          "path": "registry/parts/toasts.tsx",
+          "type": "registry:ui"
+        },
+        {
+          "path": "registry/parts/parts-core.ts",
+          "type": "registry:ui"
+        },
+        {
+          "path": "registry/parts/parts-kit.tsx",
+          "type": "registry:ui"
+        }
+      ],
+      "docs": "Import { Toasts } from \"@/components/ui/toasts\". Colours: --part-accent, --part-surface, --part-text."
+    },
+    {
       "name": "pour",
       "type": "registry:ui",
       "title": "Pour",
@@ -124,6 +147,44 @@
         }
       ],
       "docs": "Import { Seal } from \"@/components/ui/seal\". Colours: --part-accent, --part-surface, --part-text, --seal-wax, --seal-metal, --seal-wood."
+    },
+    {
+      "name": "zip",
+      "type": "registry:ui",
+      "title": "Zip",
+      "description": "Pick a range of days by opening a zip. Taken days are sewn shut.",
+      "author": "uistax",
+      "dependencies": [],
+      "files": [
+        {
+          "path": "registry/parts/zip.tsx",
+          "type": "registry:ui"
+        },
+        {
+          "path": "registry/parts/parts-core.ts",
+          "type": "registry:ui"
+        }
+      ],
+      "docs": "Import { Zip } from \"@/components/ui/zip\". Colours: --part-accent, --part-surface, --part-text, --zip-cloth, --zip-lining, --zip-metal, --zip-print."
+    },
+    {
+      "name": "patch",
+      "type": "registry:ui",
+      "title": "Patch",
+      "description": "Match fields with patch cables that hang, swing and plug in.",
+      "author": "uistax",
+      "dependencies": [],
+      "files": [
+        {
+          "path": "registry/parts/patch.tsx",
+          "type": "registry:ui"
+        },
+        {
+          "path": "registry/parts/parts-core.ts",
+          "type": "registry:ui"
+        }
+      ],
+      "docs": "Import { Patch } from \"@/components/ui/patch\". Colours: --part-accent, --part-surface, --part-text, --patch-on, --patch-panel."
     }
   ]
 }
